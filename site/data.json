@@ -1,0 +1,118 @@
+{
+  "slug": "game-studio",
+  "host": "game",
+  "title": "Game Studio",
+  "tagline": "Assets, levels and mechanics prototyping",
+  "description": "## Microservices Used",
+  "editors": [
+    {
+      "category": "Game Design Editors",
+      "name": "Level Editor",
+      "desc": "Level layout and design"
+    },
+    {
+      "category": "Game Design Editors",
+      "name": "Character/Asset Editor",
+      "desc": "Game character and asset creation"
+    },
+    {
+      "category": "Game Design Editors",
+      "name": "Game Mechanic Editor",
+      "desc": "Core gameplay rule definition"
+    },
+    {
+      "category": "Game Design Editors",
+      "name": "Dialogue Tree Editor",
+      "desc": "Branching dialogue design"
+    },
+    {
+      "category": "Game Design Editors",
+      "name": "Quest Editor",
+      "desc": "Quest and mission scripting"
+    },
+    {
+      "category": "Game Design Editors",
+      "name": "Physics Rule Editor",
+      "desc": "Physics behavior configuration"
+    },
+    {
+      "category": "Game Design Editors",
+      "name": "Inventory/Loot Editor",
+      "desc": "Item and loot table design"
+    },
+    {
+      "category": "Game Design Editors",
+      "name": "Sprite/Animation Editor",
+      "desc": "2D sprite and animation sequencing"
+    },
+    {
+      "category": "Game Design Editors",
+      "name": "Sound/SFX Editor",
+      "desc": "Sound effect and music cues"
+    },
+    {
+      "category": "Game Design Editors",
+      "name": "Leaderboard Editor",
+      "desc": "Score and ranking configuration"
+    },
+    {
+      "category": "Game Design Editors",
+      "name": "Achievement Editor",
+      "desc": "Achievement and trophy design"
+    },
+    {
+      "category": "Game Design Editors",
+      "name": "Game Balance Editor",
+      "desc": "Difficulty and economy tuning"
+    },
+    {
+      "category": "Game Design Editors",
+      "name": "Scene/Map Editor",
+      "desc": "Scene composition and map design"
+    },
+    {
+      "category": "Game Design Editors",
+      "name": "AI Behavior Editor",
+      "desc": "NPC/enemy behavior scripting"
+    },
+    {
+      "category": "Game Design Editors",
+      "name": "Playtest Feedback Editor",
+      "desc": "Playtest session feedback capture"
+    }
+  ],
+  "services": [
+    [
+      "media",
+      "new"
+    ],
+    [
+      "model",
+      "core"
+    ],
+    [
+      "agent",
+      "core"
+    ],
+    [
+      "codegen",
+      "core"
+    ],
+    [
+      "publishing",
+      "core"
+    ],
+    [
+      "asset",
+      "gap"
+    ],
+    [
+      "realtime",
+      "gap"
+    ],
+    [
+      "moderation",
+      "gap"
+    ]
+  ]
+}
